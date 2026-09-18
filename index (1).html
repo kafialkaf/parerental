@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pare22RentCar | Rental Mobil Balikpapan Terpercaya 24 Jam</title>
+    <meta name="description" content="Sewa mobil Balikpapan terbaik. Unit bersih, AC dingin, pelayanan ramah, dan siap 24 jam. Pesan sekarang via WhatsApp!" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .floating-wa {
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+        70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+        100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+      }
+
+      /* Custom Colors */
+      :root {
+        --primary-blue: #1e3a8a;
+        --accent-yellow: #fbbf24;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="bg-blue-900 text-white p-2 rounded-lg">
+          <i data-lucide="car" class="w-6 h-6"></i>
+        </div>
+        <span class="text-xl font-bold tracking-tight text-blue-900">Pare22<span class="text-amber-500">RentCar</span></span>
+      </div>
+      
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-8 font-medium text-slate-700">
+        <a href="#home" class="hover:text-blue-900 transition-colors">Home</a>
+        <a href="#keunggulan" class="hover:text-blue-900 transition-colors">Keunggulan</a>
+        <a href="#mobil" class="hover:text-blue-900 transition-colors">Daftar Mobil</a>
+        <a href="#testimoni" class="hover:text-blue-900 transition-colors">Testimoni</a>
+        <a href="#kontak" class="bg-blue-900 text-white px-5 py-2 rounded-full hover:bg-blue-800 transition-all shadow-lg">Pesan Sekarang</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="menu-toggle" class="md:hidden text-slate-900">
+        <i data-lucide="menu" class="w-8 h-8"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center gap-8 text-2xl font-bold translate-x-full transition-transform duration-300">
+      <button id="menu-close" class="absolute top-6 right-6">
+        <i data-lucide="x" class="w-10 h-10"></i>
+      </button>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#keunggulan" class="mobile-link">Keunggulan</a>
+      <a href="#mobil" class="mobile-link">Daftar Mobil</a>
+      <a href="#testimoni" class="mobile-link">Testimoni</a>
+      <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20sewa%20mobil%20di%20Pare22RentCar" target="_blank" class="bg-blue-900 text-white px-8 py-3 rounded-full">WhatsApp Kami</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/2 h-full bg-blue-50 -z-10 rounded-l-[100px] hidden lg:block"></div>
+      <div class="container mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="fade-in">
+          <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-800 px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <span>Rental Mobil #1 di Balikpapan</span>
+          </div>
+          <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+            Rental Mobil Balikpapan Terpercaya – <span class="text-blue-900">Unit Bersih & Siap 24 Jam</span>
+          </h1>
+          <p class="text-lg text-slate-600 mb-8 max-w-lg">
+            Butuh mobil cepat? Kami siap antar kapan saja dengan pelayanan ramah & unit terbaik untuk perjalanan wisata, kerja, atau keluarga Anda.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20sewa%20mobil%20di%20Pare22RentCar" target="_blank" class="flex items-center justify-center gap-2 bg-amber-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-amber-600 transition-all shadow-xl shadow-amber-200 group">
+              <span>Pesan via WhatsApp</span>
+              <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+            <a href="#mobil" class="flex items-center justify-center gap-2 bg-white border-2 border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:border-blue-900 hover:text-blue-900 transition-all">
+              Lihat Armada
+            </a>
+          </div>
+          <div class="mt-10 flex items-center gap-4">
+            <div class="flex -space-x-3">
+              <img src="https://i.pravatar.cc/100?u=1" class="w-10 h-10 rounded-full border-2 border-white" alt="User" referrerPolicy="no-referrer">
+              <img src="https://i.pravatar.cc/100?u=2" class="w-10 h-10 rounded-full border-2 border-white" alt="User" referrerPolicy="no-referrer">
+              <img src="https://i.pravatar.cc/100?u=3" class="w-10 h-10 rounded-full border-2 border-white" alt="User" referrerPolicy="no-referrer">
+            </div>
+            <div class="text-sm">
+              <div class="flex items-center gap-1 text-amber-500">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <span class="font-bold text-slate-900 ml-1">4.7/5</span>
+              </div>
+              <p class="text-slate-500">Dari 500+ pelanggan puas</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative fade-in">
+          <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="Rental Mobil Balikpapan" class="rounded-3xl shadow-2xl z-10 relative" referrerPolicy="no-referrer">
+          <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 hidden md:block">
+            <div class="flex items-center gap-4">
+              <div class="bg-green-100 text-green-600 p-3 rounded-full">
+                <i data-lucide="check-circle" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <p class="font-bold text-slate-900">Unit Selalu Ready</p>
+                <p class="text-xs text-slate-500">Update setiap saat</p>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -top-6 -right-6 bg-blue-900 text-white p-6 rounded-2xl shadow-xl z-20 hidden md:block">
+            <p class="text-3xl font-bold">24<span class="text-sm font-normal">Jam</span></p>
+            <p class="text-xs opacity-80">Layanan Non-stop</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="py-24 bg-white">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-16 fade-in">
+          <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-4">Mengapa Memilih Kami?</h2>
+          <p class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6">Kenyamanan Anda Adalah Prioritas Utama Kami</p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Benefit 1 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="sparkles" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Mobil Baru & Bersih</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Semua unit kami dalam kondisi prima, wangi, dan selalu dibersihkan sebelum diserahkan ke pelanggan.
+            </p>
+          </div>
+          
+          <!-- Benefit 2 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="thermometer-snowflake" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">AC Dingin & Nyaman</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Kami menjamin AC di setiap unit berfungsi dengan sangat baik agar perjalanan Anda tetap sejuk.
+            </p>
+          </div>
+
+          <!-- Benefit 3 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="zap" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Fast Response 24 Jam</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Tim kami standby 24 jam untuk melayani kebutuhan mendadak Anda dengan respon yang sangat cepat.
+            </p>
+          </div>
+
+          <!-- Benefit 4 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="smile" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Pelayanan Ramah</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Kepuasan pelanggan adalah segalanya. Kami melayani dengan senyum dan keramahan khas Balikpapan.
+            </p>
+          </div>
+
+          <!-- Benefit 5 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="users" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Banyak Pelanggan Repeat</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Kualitas kami terbukti dengan banyaknya pelanggan yang kembali menggunakan jasa kami berkali-kali.
+            </p>
+          </div>
+
+          <!-- Benefit 6 -->
+          <div class="p-8 rounded-3xl bg-slate-50 hover:bg-blue-900 hover:text-white transition-all duration-300 group fade-in">
+            <div class="bg-blue-100 text-blue-900 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+              <i data-lucide="award" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Terpercaya & Recommended</h3>
+            <p class="text-slate-600 group-hover:text-blue-100 transition-colors">
+              Direkomendasikan oleh banyak pelanggan sebagai rental mobil terbaik di Balikpapan Regency dan sekitarnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Mobil Section -->
+    <section id="mobil" class="py-24 bg-slate-50">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 fade-in">
+          <div class="max-w-xl">
+            <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-4">Armada Kami</h2>
+            <p class="text-3xl md:text-4xl font-extrabold text-slate-900">Pilih Unit Terbaik Untuk Perjalanan Anda</p>
+          </div>
+          <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20tanya%20daftar%20lengkap%20mobil%20di%20Pare22RentCar" target="_blank" class="text-blue-900 font-bold flex items-center gap-2 hover:gap-4 transition-all">
+            Lihat Semua Unit <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Car 1 -->
+          <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group fade-in">
+            <div class="relative overflow-hidden h-56">
+              <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" referrerPolicy="no-referrer">
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-blue-900">
+                Terlaris
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-slate-900">Toyota Avanza</h3>
+                  <p class="text-slate-500 text-sm">Manual / Matic</p>
+                </div>
+                <div class="text-right">
+                  <p class="text-xs text-slate-400 uppercase font-bold">Mulai Dari</p>
+                  <p class="text-xl font-extrabold text-blue-900">Rp 350rb<span class="text-xs font-normal text-slate-500">/hari</span></p>
+                </div>
+              </div>
+              <div class="flex gap-4 mb-8 text-sm text-slate-600">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="users" class="w-4 h-4"></i>
+                  <span>7 Kursi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                  <span>2 Bagasi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="fuel" class="w-4 h-4"></i>
+                  <span>Bensin</span>
+                </div>
+              </div>
+              <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20pesan%20Toyota%20Avanza%20di%20Pare22RentCar" target="_blank" class="block w-full text-center bg-blue-900 text-white py-4 rounded-xl font-bold hover:bg-blue-800 transition-colors">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <!-- Car 2 -->
+          <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group fade-in">
+            <div class="relative overflow-hidden h-56">
+              <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="Toyota Innova Reborn" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" referrerPolicy="no-referrer">
+              <div class="absolute top-4 right-4 bg-blue-900 px-3 py-1 rounded-full text-xs font-bold text-white">
+                Premium
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-slate-900">Innova Reborn</h3>
+                  <p class="text-slate-500 text-sm">Matic / Diesel</p>
+                </div>
+                <div class="text-right">
+                  <p class="text-xs text-slate-400 uppercase font-bold">Mulai Dari</p>
+                  <p class="text-xl font-extrabold text-blue-900">Rp 600rb<span class="text-xs font-normal text-slate-500">/hari</span></p>
+                </div>
+              </div>
+              <div class="flex gap-4 mb-8 text-sm text-slate-600">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="users" class="w-4 h-4"></i>
+                  <span>7 Kursi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                  <span>4 Bagasi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="fuel" class="w-4 h-4"></i>
+                  <span>Solar</span>
+                </div>
+              </div>
+              <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20pesan%20Innova%20Reborn%20di%20Pare22RentCar" target="_blank" class="block w-full text-center bg-blue-900 text-white py-4 rounded-xl font-bold hover:bg-blue-800 transition-colors">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <!-- Car 3 -->
+          <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group fade-in">
+            <div class="relative overflow-hidden h-56">
+              <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80" alt="Mitsubishi Xpander" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-slate-900">Mitsubishi Xpander</h3>
+                  <p class="text-slate-500 text-sm">Matic / Bensin</p>
+                </div>
+                <div class="text-right">
+                  <p class="text-xs text-slate-400 uppercase font-bold">Mulai Dari</p>
+                  <p class="text-xl font-extrabold text-blue-900">Rp 450rb<span class="text-xs font-normal text-slate-500">/hari</span></p>
+                </div>
+              </div>
+              <div class="flex gap-4 mb-8 text-sm text-slate-600">
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="users" class="w-4 h-4"></i>
+                  <span>7 Kursi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                  <span>3 Bagasi</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i data-lucide="fuel" class="w-4 h-4"></i>
+                  <span>Bensin</span>
+                </div>
+              </div>
+              <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20pesan%20Mitsubishi%20Xpander%20di%20Pare22RentCar" target="_blank" class="block w-full text-center bg-blue-900 text-white py-4 rounded-xl font-bold hover:bg-blue-800 transition-colors">Pesan Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni Section -->
+    <section id="testimoni" class="py-24 bg-white overflow-hidden">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-16 fade-in">
+          <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-4">Apa Kata Mereka?</h2>
+          <p class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-6">Cerita Dari Pelanggan Setia Kami</p>
+          <div class="flex items-center justify-center gap-2 text-amber-500 text-xl font-bold">
+            <i data-lucide="star" class="fill-current"></i>
+            <i data-lucide="star" class="fill-current"></i>
+            <i data-lucide="star" class="fill-current"></i>
+            <i data-lucide="star" class="fill-current"></i>
+            <i data-lucide="star" class="fill-current"></i>
+            <span class="text-slate-900 ml-2">4.7 / 5.0 Google Review</span>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Testi 1 -->
+          <div class="p-8 rounded-3xl bg-slate-50 relative fade-in">
+            <i data-lucide="quote" class="absolute top-6 right-8 w-12 h-12 text-blue-100"></i>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="https://i.pravatar.cc/100?u=10" class="w-14 h-14 rounded-full" alt="User" referrerPolicy="no-referrer">
+              <div>
+                <p class="font-bold text-slate-900">Andi Pratama</p>
+                <p class="text-xs text-slate-500">Wisatawan</p>
+              </div>
+            </div>
+            <p class="text-slate-600 italic leading-relaxed">
+              “Pelayanan ramah, kondisi kendaraan sangat baik, recommended banget buat yang lagi liburan di Balikpapan. Proses bookingnya juga gampang lewat WA.”
+            </p>
+          </div>
+
+          <!-- Testi 2 -->
+          <div class="p-8 rounded-3xl bg-slate-50 relative fade-in">
+            <i data-lucide="quote" class="absolute top-6 right-8 w-12 h-12 text-blue-100"></i>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="https://i.pravatar.cc/100?u=11" class="w-14 h-14 rounded-full" alt="User" referrerPolicy="no-referrer">
+              <div>
+                <p class="font-bold text-slate-900">Siti Aminah</p>
+                <p class="text-xs text-slate-500">Ibu Rumah Tangga</p>
+              </div>
+            </div>
+            <p class="text-slate-600 italic leading-relaxed">
+              “Unit baru semua dan owner sangat baik. Mobil bersih, AC dingin, pelayanan bagus. Sudah beberapa kali pakai, selalu puas dengan layanannya.”
+            </p>
+          </div>
+
+          <!-- Testi 3 -->
+          <div class="p-8 rounded-3xl bg-slate-50 relative fade-in">
+            <i data-lucide="quote" class="absolute top-6 right-8 w-12 h-12 text-blue-100"></i>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="https://i.pravatar.cc/100?u=12" class="w-14 h-14 rounded-full" alt="User" referrerPolicy="no-referrer">
+              <div>
+                <p class="font-bold text-slate-900">Budi Santoso</p>
+                <p class="text-xs text-slate-500">Pekerja Proyek</p>
+              </div>
+            </div>
+            <p class="text-slate-600 italic leading-relaxed">
+              “Mobil bersih, AC dingin, pelayanan bagus. Sangat membantu saat ada urusan kerja mendadak di Balikpapan. Fast response banget!”
+            </p>
+          </div>
+
+          <!-- Testi 4 -->
+          <div class="p-8 rounded-3xl bg-slate-50 relative fade-in">
+            <i data-lucide="quote" class="absolute top-6 right-8 w-12 h-12 text-blue-100"></i>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="https://i.pravatar.cc/100?u=13" class="w-14 h-14 rounded-full" alt="User" referrerPolicy="no-referrer">
+              <div>
+                <p class="font-bold text-slate-900">Rina Wijaya</p>
+                <p class="text-xs text-slate-500">Pelanggan Tetap</p>
+              </div>
+            </div>
+            <p class="text-slate-600 italic leading-relaxed">
+              “Sudah beberapa kali pakai, selalu puas. Unitnya terawat dan harganya sangat kompetitif. Ownernya juga sangat pengertian.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang" class="py-24 bg-blue-900 text-white">
+      <div class="container mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-16 items-center">
+        <div class="fade-in">
+          <h2 class="text-amber-400 font-bold uppercase tracking-widest text-sm mb-4 text-center lg:text-left">Tentang Kami</h2>
+          <p class="text-3xl md:text-5xl font-extrabold mb-8 text-center lg:text-left">Solusi Rental Mobil Terpercaya di Balikpapan</p>
+          <div class="space-y-6 text-blue-100 text-lg">
+            <p>
+              Pare22RentCar adalah penyedia jasa sewa mobil yang berlokasi strategis di Balikpapan Selatan. Kami hadir untuk memberikan solusi transportasi yang aman, nyaman, dan terjangkau bagi warga lokal maupun pendatang.
+            </p>
+            <p>
+              Fokus utama kami adalah pada kualitas unit dan pelayanan. Kami percaya bahwa perjalanan yang menyenangkan dimulai dari kendaraan yang prima dan pelayanan yang ramah. Itulah mengapa kami selalu memastikan setiap unit dalam kondisi terbaik sebelum sampai ke tangan Anda.
+            </p>
+            <div class="grid grid-cols-2 gap-6 pt-6">
+              <div>
+                <p class="text-4xl font-bold text-white mb-1">500+</p>
+                <p class="text-sm text-blue-300 uppercase font-bold tracking-wider">Pelanggan Puas</p>
+              </div>
+              <div>
+                <p class="text-4xl font-bold text-white mb-1">20+</p>
+                <p class="text-sm text-blue-300 uppercase font-bold tracking-wider">Unit Armada</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative fade-in">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Pare22RentCar Office" class="rounded-3xl shadow-2xl" referrerPolicy="no-referrer">
+          <div class="absolute -bottom-10 -right-10 bg-amber-500 p-8 rounded-3xl shadow-xl hidden xl:block">
+            <p class="text-blue-900 font-black text-5xl mb-2">100%</p>
+            <p class="text-blue-900 font-bold uppercase text-sm tracking-widest">Kepuasan Terjamin</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-white">
+      <div class="container mx-auto px-6 md:px-12 max-w-4xl">
+        <div class="text-center mb-16 fade-in">
+          <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-4">FAQ</h2>
+          <p class="text-3xl md:text-4xl font-extrabold text-slate-900">Pertanyaan Yang Sering Diajukan</p>
+        </div>
+
+        <div class="space-y-4 fade-in">
+          <!-- FAQ 1 -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden">
+            <button class="faq-toggle w-full flex items-center justify-between p-6 text-left hover:bg-slate-50 transition-colors">
+              <span class="font-bold text-slate-900">Apakah bisa lepas kunci?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden p-6 pt-0 text-slate-600 border-t border-slate-100">
+              Ya, kami menyediakan layanan lepas kunci dengan syarat dan ketentuan yang berlaku. Silakan hubungi admin kami untuk detail persyaratannya.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden">
+            <button class="faq-toggle w-full flex items-center justify-between p-6 text-left hover:bg-slate-50 transition-colors">
+              <span class="font-bold text-slate-900">Apakah tersedia supir?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden p-6 pt-0 text-slate-600 border-t border-slate-100">
+              Tentu saja. Kami memiliki tim supir profesional yang ramah, berpengalaman, dan menguasai rute di Balikpapan serta Kalimantan Timur.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden">
+            <button class="faq-toggle w-full flex items-center justify-between p-6 text-left hover:bg-slate-50 transition-colors">
+              <span class="font-bold text-slate-900">Bisa booking mendadak?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden p-6 pt-0 text-slate-600 border-t border-slate-100">
+              Bisa! Selama unit masih tersedia, kami siap melayani booking mendadak 24 jam. Namun, kami sarankan booking minimal 1 hari sebelumnya untuk memastikan ketersediaan unit pilihan Anda.
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden">
+            <button class="faq-toggle w-full flex items-center justify-between p-6 text-left hover:bg-slate-50 transition-colors">
+              <span class="font-bold text-slate-900">Area layanan mana saja?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
+            </button>
+            <div class="faq-content hidden p-6 pt-0 text-slate-600 border-t border-slate-100">
+              Kami melayani seluruh area Balikpapan, termasuk antar-jemput Bandara Sepinggan, hotel, dan kantor. Kami juga melayani perjalanan luar kota seperti Samarinda, IKN, dan sekitarnya.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-slate-50">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="bg-blue-900 rounded-[40px] p-10 md:p-20 text-center relative overflow-hidden fade-in">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-blue-800 rounded-full -mr-32 -mt-32 opacity-50"></div>
+          <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-800 rounded-full -ml-32 -mb-32 opacity-50"></div>
+          
+          <div class="relative z-10">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Butuh Mobil Sekarang?</h2>
+            <p class="text-blue-100 text-lg mb-10 max-w-2xl mx-auto">
+              Jangan biarkan rencana Anda tertunda. Hubungi kami sekarang dan dapatkan unit terbaik dengan harga spesial hari ini!
+            </p>
+            <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20booking%20mobil%20sekarang%20di%20Pare22RentCar" target="_blank" class="inline-flex items-center gap-3 bg-amber-500 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:bg-amber-600 transition-all shadow-2xl shadow-amber-900/20">
+              <i data-lucide="message-circle" class="w-6 h-6"></i>
+              <span>Klik WhatsApp & Booking Sekarang</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak & Lokasi Section -->
+    <section id="kontak" class="py-24 bg-white">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="grid lg:grid-cols-2 gap-16">
+          <div class="fade-in">
+            <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-4">Kontak Kami</h2>
+            <p class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-8">Hubungi Kami Untuk Informasi Lebih Lanjut</p>
+            
+            <div class="space-y-8">
+              <div class="flex gap-6">
+                <div class="bg-blue-50 text-blue-900 p-4 rounded-2xl h-fit">
+                  <i data-lucide="map-pin" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-slate-900 text-lg mb-1">Alamat Kantor</p>
+                  <p class="text-slate-600">Jl. Balikpapan Regency Blk. CD2 No.12, Sepinggan, Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76115</p>
+                </div>
+              </div>
+
+              <div class="flex gap-6">
+                <div class="bg-blue-50 text-blue-900 p-4 rounded-2xl h-fit">
+                  <i data-lucide="phone" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-slate-900 text-lg mb-1">Telepon / WhatsApp</p>
+                  <a href="tel:08115902269" class="text-slate-600 hover:text-blue-900 transition-colors">0811-5902-269</a>
+                </div>
+              </div>
+
+              <div class="flex gap-6">
+                <div class="bg-blue-50 text-blue-900 p-4 rounded-2xl h-fit">
+                  <i data-lucide="clock" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-slate-900 text-lg mb-1">Jam Operasional</p>
+                  <p class="text-slate-600">Buka 24 Jam (Setiap Hari)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-12 p-8 bg-slate-50 rounded-3xl border border-slate-100">
+              <p class="font-bold text-slate-900 mb-4">Ikuti Kami</p>
+              <div class="flex gap-4">
+                <a href="#" class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-all text-slate-600 hover:text-blue-900">
+                  <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-all text-slate-600 hover:text-blue-900">
+                  <i data-lucide="facebook" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-all text-slate-600 hover:text-blue-900">
+                  <i data-lucide="twitter" class="w-6 h-6"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="fade-in h-[400px] lg:h-full min-h-[400px]">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.817284687289!2d116.8920146!3d-1.2835153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df1473955555555%3A0x6333333333333333!2sJl.%20Balikpapan%20Regency%20Blk.%20CD2%20No.12%2C%20Sepinggan%2C%20Kec.%20Balikpapan%20Sel.%2C%20Kota%20Balikpapan%2C%20Kalimantan%20Timur%2076115!5e0!3m2!1sid!2sid!4v1711440000000!5m2!1sid!2sid" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              class="rounded-3xl shadow-xl"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12">
+      <div class="container mx-auto px-6 md:px-12">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8 border-b border-slate-800 pb-12 mb-12">
+          <div class="flex items-center gap-2">
+            <div class="bg-blue-600 text-white p-2 rounded-lg">
+              <i data-lucide="car" class="w-6 h-6"></i>
+            </div>
+            <span class="text-2xl font-bold tracking-tight">Pare22<span class="text-amber-500">RentCar</span></span>
+          </div>
+          <div class="flex flex-wrap justify-center gap-8 text-slate-400 font-medium">
+            <a href="#home" class="hover:text-white transition-colors">Home</a>
+            <a href="#keunggulan" class="hover:text-white transition-colors">Keunggulan</a>
+            <a href="#mobil" class="hover:text-white transition-colors">Mobil</a>
+            <a href="#testimoni" class="hover:text-white transition-colors">Testimoni</a>
+            <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+          <p>&copy; 2026 Pare22RentCar Balikpapan. All rights reserved.</p>
+          <p>Designed for Conversion & Trust</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/628115902269?text=Halo%2C%20saya%20ingin%20sewa%20mobil%20di%20Pare22RentCar" target="_blank" class="fixed bottom-6 right-6 z-[100] bg-green-500 text-white p-4 rounded-full shadow-2xl floating-wa flex items-center justify-center group">
+      <i data-lucide="message-circle" class="w-8 h-8"></i>
+      <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-3 transition-all duration-500 font-bold whitespace-nowrap">Chat WhatsApp</span>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+      // Initialize Lucide Icons
+      lucide.createIcons();
+
+      // Navbar Scroll Effect
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('bg-white', 'shadow-md', 'py-3');
+          navbar.classList.remove('py-4');
+        } else {
+          navbar.classList.remove('bg-white', 'shadow-md', 'py-3');
+          navbar.classList.add('py-4');
+        }
+      });
+
+      // Mobile Menu Toggle
+      const menuToggle = document.getElementById('menu-toggle');
+      const menuClose = document.getElementById('menu-close');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-full');
+      });
+
+      menuClose.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('translate-x-full');
+        });
+      });
+
+      // FAQ Accordion
+      const faqToggles = document.querySelectorAll('.faq-toggle');
+      faqToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+          const content = toggle.nextElementSibling;
+          const icon = toggle.querySelector('i');
+          
+          // Close other FAQs
+          document.querySelectorAll('.faq-content').forEach(otherContent => {
+            if (otherContent !== content) {
+              otherContent.classList.add('hidden');
+              otherContent.previousElementSibling.querySelector('i').classList.remove('rotate-180');
+            }
+          });
+
+          content.classList.toggle('hidden');
+          icon.classList.toggle('rotate-180');
+        });
+      });
+
+      // Intersection Observer for Fade In Animation
+      const observerOptions = {
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.fade-in').forEach(el => {
+        observer.observe(el);
+      });
+
+      // Smooth Scroll for all anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            window.scrollTo({
+              top: target.offsetTop - 80,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
+
